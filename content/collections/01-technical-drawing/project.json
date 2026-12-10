@@ -1,0 +1,66 @@
+{
+  "slug": "technical-drawing",
+  "title": "Technical drawing",
+  "subtitle": "CAD sets and grading",
+  "summary": "Design-intent drawings for client and studio work, set out to be built from.",
+  "intro": "Design-intent drawings for client and studio work, set out to be built from: a planting plan for a built project, grading plans with spot elevations, slopes and drainage to bioswales, and a dimensioned layout plan.",
+  "facts": [
+    [
+      "L3.0",
+      "Camp Solelim · planting plan"
+    ],
+    [
+      "L4.0",
+      "Victoria Road · grading, gateway"
+    ],
+    [
+      "L4.1",
+      "Victoria Road · grading, transit loop"
+    ],
+    [
+      "L1.1a",
+      "Clarksburg Cottage · softscape layout"
+    ]
+  ],
+  "hero": {
+    "src": "grading-l4-0-detail.jpg",
+    "alt": "Detail of L4.0 grading plan around the roundabout",
+    "position": "50% 50%"
+  },
+  "sections": [
+    {
+      "heading": "",
+      "text": "",
+      "figures": [
+        {
+          "src": "grading-l4-0.jpg",
+          "alt": "Victoria Road grading plan sheet L4.0, gateway",
+          "caption": "Victoria Road · L4.0 grading plan (gateway)",
+          "size": "full",
+          "fit": "contain"
+        },
+        {
+          "src": "planting-plan-l3-0.jpg",
+          "alt": "Camp Solelim planting plan sheet L3.0",
+          "caption": "Camp Solelim · L3.0 planting plan",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "grading-l4-1.jpg",
+          "alt": "Victoria Road grading plan sheet L4.1, transit loop",
+          "caption": "Victoria Road · L4.1 grading plan (transit loop)",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "layout-plan-l1-1a.jpg",
+          "alt": "Clarksburg Cottage softscape layout plan L1.1a",
+          "caption": "Clarksburg Cottage · L1.1a softscape layout plan",
+          "size": "full",
+          "fit": "contain"
+        }
+      ]
+    }
+  ]
+}

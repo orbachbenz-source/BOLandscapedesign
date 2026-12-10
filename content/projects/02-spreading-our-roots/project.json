@@ -1,0 +1,79 @@
+{
+  "slug": "spreading-our-roots",
+  "title": "Spreading Our Roots",
+  "subtitle": "A commemorative garden",
+  "tag": "Competition · Honourable Mention",
+  "card_meta": "Sole designer · Guelph, ON · 2025",
+  "summary": "A solo competition entry for a commemorative garden at the D.M. Rutherford Conservatory. Awarded an Honourable Mention.",
+  "intro": "A solo competition entry for a commemorative garden at the D.M. Rutherford Conservatory. Curving paths, a sweeping seat wall, arbours and layered planting carry visitors through the garden.",
+  "facts": [
+    [
+      "Role",
+      "Sole designer"
+    ],
+    [
+      "Place",
+      "Guelph, ON"
+    ],
+    [
+      "Year",
+      "2025"
+    ],
+    [
+      "Result",
+      "Honourable Mention"
+    ]
+  ],
+  "hero": {
+    "src": "hero.jpg",
+    "alt": "Render of the commemorative garden with arbours, curving paths and planting",
+    "position": "50% 50%"
+  },
+  "sections": [
+    {
+      "heading": "Designing the walk",
+      "text": "The plan, pathways diagram and renders were developed together to set how visitors move through the garden, where the paths open up, and where people stop to sit beside the planting.",
+      "figures": [
+        {
+          "src": "site-plan.jpg",
+          "alt": "Garden plan",
+          "caption": "Site plan",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "pathways.jpg",
+          "alt": "Pathways diagram",
+          "caption": "Pathways",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "render-seat-wall.jpg",
+          "alt": "Render of the garden seat wall and planting",
+          "caption": "Seat wall and planting",
+          "size": "full"
+        },
+        {
+          "src": "feature-sketch.jpg",
+          "alt": "Pen sketch of the garden walk, planting and seat walls",
+          "caption": "Feature sketch",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "render-water-channel.jpg",
+          "alt": "Render of the curving seat wall with its water channel beside the lawn",
+          "caption": "Water channel seat wall",
+          "size": "half"
+        },
+        {
+          "src": "render-eye-level.jpg",
+          "alt": "Render of seat walls and planting",
+          "caption": "Eye level",
+          "size": "full"
+        }
+      ]
+    }
+  ]
+}

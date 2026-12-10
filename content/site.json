@@ -1,0 +1,43 @@
+{
+  "name": "Ben Orbach",
+  "title": "Ben Orbach | Landscape Architecture",
+  "description": "Portfolio of Ben Orbach, Bachelor of Landscape Architecture student at the University of Guelph, based in Toronto.",
+  "tagline": "Landscape architecture that starts with the ground.",
+  "about": "I'm a third-year landscape architecture student at the University of Guelph, based in Toronto. Through my practice, BOLD, I've taken client work from first sketch to construction.",
+  "resume_highlights": [
+    "BLA, University of Guelph · 2024 to 2028",
+    "Dean's Honour List · F24, W25, W26",
+    "Independent designer, BOLD · 2025 to present",
+    "Honourable Mention · 2025"
+  ],
+  "resume_pdf": "files/Ben-Orbach-Resume-2027.pdf",
+  "portfolio_pdf": "files/Ben-Orbach-Portfolio-2027.pdf",
+  "emails": [
+    [
+      "Personal",
+      "orbach.benz@gmail.com"
+    ],
+    [
+      "School",
+      "borbach@uoguelph.ca"
+    ]
+  ],
+  "phone": "647 528 6746",
+  "location": "Toronto, ON",
+  "links": [],
+  "years": "2025 to 2026",
+  "hero_images": [
+    [
+      "hero-island.jpg",
+      "Render of the SoliGrove at Camp Solelim"
+    ],
+    [
+      "hero-island-2.jpg",
+      "Render of the Spreading Our Roots commemorative garden"
+    ],
+    [
+      "hero-island-3.jpg",
+      "Aerial render of the Clarksburg Cottage backyard"
+    ]
+  ]
+}

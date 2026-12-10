@@ -1,0 +1,85 @@
+{
+  "slug": "clarksburg-cottage",
+  "title": "Clarksburg Cottage",
+  "subtitle": "A family backyard on a wooded slope",
+  "tag": "Residential client work",
+  "card_meta": "Lead and sole designer · Clarksburg, ON · 2026",
+  "summary": "A backyard on a wooded slope, documented as a 1:50 AutoCAD design-intent set, designed around working drainage.",
+  "intro": "A backyard design for a family cottage, drawn as an AutoCAD design-intent set at 1:50. A forested hill slopes toward the yard, so the existing french drain and river rock stay as working drainage.",
+  "facts": [
+    [
+      "Role",
+      "Lead and sole designer"
+    ],
+    [
+      "Place",
+      "Clarksburg, ON"
+    ],
+    [
+      "Year",
+      "2026"
+    ],
+    [
+      "Set",
+      "L0.0 to L1.1 · 24 × 36"
+    ]
+  ],
+  "hero": {
+    "src": "hero.jpg",
+    "alt": "Render of the cottage backyard with grasses and a stepping-stone path",
+    "position": "50% 50%"
+  },
+  "sections": [
+    {
+      "heading": "Concept",
+      "text": "",
+      "figures": [
+        {
+          "src": "concept.jpg",
+          "alt": "Concept sketch",
+          "caption": "Concept",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "site-plan.jpg",
+          "alt": "Cottage site plan",
+          "caption": "Site plan",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "render-backyard.jpg",
+          "alt": "Backyard render",
+          "caption": "Render",
+          "size": "full"
+        }
+      ]
+    },
+    {
+      "heading": "Drawn to be built",
+      "text": "The design-intent set runs from existing conditions and tree management through demolition, site and layout plans, at 1:50 on 24 × 36 sheets. The pergola is shown as a reserved footprint, since its product and supplier are still to be confirmed.",
+      "figures": [
+        {
+          "src": "render-aerial.jpg",
+          "alt": "Aerial render of the cottage backyard",
+          "caption": "Aerial render",
+          "size": "half"
+        },
+        {
+          "src": "render-path.jpg",
+          "alt": "Render of the stepping-stone path between salvia and river rock, leading to the pergola",
+          "caption": "Stepping-stone path",
+          "size": "half"
+        },
+        {
+          "src": "layout-plan-l1-1a.jpg",
+          "alt": "Softscape layout plan sheet L1.1a, 1:50, dimensioned from three points of beginning on the house",
+          "caption": "L1.1a softscape layout plan · 1:50",
+          "size": "full",
+          "fit": "contain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "victoria-road",
+  "title": "Victoria Road",
+  "subtitle": "Ascending Horizons",
+  "tag": "Studio · Team project",
+  "card_meta": "Team studio · Guelph, ON · 2026",
+  "summary": "A team studio: Victoria Road as a gateway to Guelph’s Innovation District, with a roundabout, a green-roofed transit hub and a climate wall. I drew the grading plans.",
+  "intro": "A third-year team studio. Our team, Build Collective, redesigned Victoria Road as the gateway to Guelph’s proposed Innovation District, building upward rather than outward to protect the Arboretum: a roundabout with a limestone sculpture, a transit hub under a green roof, and a planted climate wall along the greenway.",
+  "facts": [
+    [
+      "Team",
+      "Build Collective · Orbach, Ceranic, Jacklin, McVeigh, Nyvall, Presta"
+    ],
+    [
+      "My part",
+      "Grading plans L4.0 + L4.1 · limestone sculpture detail · sections A-A and B-B (co-drawn) · Pathfinder analysis"
+    ],
+    [
+      "Year",
+      "2026 · LARC 3440"
+    ],
+    [
+      "Place",
+      "Guelph, ON"
+    ]
+  ],
+  "hero": {
+    "src": "hero.jpg",
+    "alt": "Render of the transit hub with its sloped green roof and bus loop",
+    "position": "48% 50%"
+  },
+  "sections": [
+    {
+      "heading": "The gateway",
+      "text": "",
+      "figures": [
+        {
+          "src": "render-roundabout.jpg",
+          "alt": "Render of the gateway roundabout with the limestone sculpture and planted medians",
+          "caption": "Gateway roundabout · limestone sculpture",
+          "size": "full"
+        },
+        {
+          "src": "render-climate-wall.jpg",
+          "alt": "Render of the greenway beside the planted climate wall",
+          "caption": "Climate wall · greenway",
+          "size": "half"
+        },
+        {
+          "src": "sketch-transit-hub.jpg",
+          "alt": "Watercolour concept sketch of the transit hub",
+          "caption": "Transit hub · concept sketch",
+          "size": "half"
+        },
+        {
+          "src": "section-c-c.jpg",
+          "alt": "Section C-C through the roundabout, 60 m right of way",
+          "caption": "Section C-C · through the roundabout",
+          "size": "full",
+          "fit": "contain",
+          "ratio": "21/8"
+        }
+      ]
+    },
+    {
+      "heading": "Grading",
+      "text": "I drew the grading plans for the gateway and the transit loop individually within the team studio: spot elevations, slopes and drainage to bioswales.",
+      "figures": [
+        {
+          "src": "grading-l4-0.jpg",
+          "alt": "Victoria Road grading plan sheet L4.0, gateway",
+          "caption": "L4.0 grading plan · gateway",
+          "size": "full",
+          "fit": "contain"
+        },
+        {
+          "src": "grading-l4-1.jpg",
+          "alt": "Victoria Road grading plan sheet L4.1, transit loop",
+          "caption": "L4.1 grading plan · transit loop",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "grading-l4-0-detail.jpg",
+          "alt": "Detail of L4.0: spot elevations, slopes and proposed contours around the roundabout bioswale",
+          "caption": "L4.0 detail · roundabout spot grades",
+          "size": "half",
+          "fit": "contain"
+        }
+      ]
+    }
+  ]
+}

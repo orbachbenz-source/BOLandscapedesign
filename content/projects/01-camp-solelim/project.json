@@ -1,0 +1,109 @@
+{
+  "slug": "camp-solelim",
+  "title": "Camp Solelim",
+  "subtitle": "The SoliGrove and outdoor kitchen",
+  "tag": "Client work · Built",
+  "card_meta": "Lead and sole designer · Sudbury, ON · 2025 to 2026",
+  "summary": "An underused field and marsh, taken from first sketch to construction with the camp's board and committee. Phase one is built.",
+  "intro": "An underused field and marsh, taken from first sketch to construction with the camp's board, director and infrastructure committee. The outdoor kitchen and fire circle are built; the SoliGrove adds a shaded grove, outdoor gym, native planting and accessible paths.",
+  "facts": [
+    [
+      "Role",
+      "Lead and sole designer"
+    ],
+    [
+      "Place",
+      "Sudbury, ON"
+    ],
+    [
+      "Year",
+      "2025 to 2026"
+    ],
+    [
+      "Status",
+      "Phase 1 built"
+    ]
+  ],
+  "hero": {
+    "src": "hero.jpg",
+    "alt": "Render of the SoliGrove shade structures, footbridge and planting",
+    "position": "50% 50%"
+  },
+  "sections": [
+    {
+      "heading": "Concept to plan",
+      "text": "Hand-drawn zoning came first, then 3D renders to walk the board and committee through the design.",
+      "figures": [
+        {
+          "src": "concept-sketch.jpg",
+          "alt": "Zoning concept sketch",
+          "caption": "Concept sketch",
+          "size": "third",
+          "fit": "contain"
+        },
+        {
+          "src": "site-plan-l1-0.jpg",
+          "alt": "Site plan sheet L1.0",
+          "caption": "L1.0 site plan",
+          "size": "two-thirds",
+          "fit": "contain"
+        },
+        {
+          "src": "render-aerial.jpg",
+          "alt": "Aerial render of the SoliGrove",
+          "caption": "Aerial render",
+          "size": "half"
+        },
+        {
+          "src": "render-eye-level.jpg",
+          "alt": "Eye-level render of the SoliGrove",
+          "caption": "Eye-level render",
+          "size": "half"
+        }
+      ]
+    },
+    {
+      "heading": "From sketch to site",
+      "text": "A full AutoCAD design-intent set, covering existing conditions, tree management, demolition, site, layout and planting, is what the first phase was built from.",
+      "figures": [
+        {
+          "src": "construction.jpg",
+          "alt": "Site grading during construction",
+          "caption": "Phase 1 · in construction",
+          "size": "half"
+        },
+        {
+          "src": "built-fire-circle.jpg",
+          "alt": "Completed fire circle and outdoor kitchen pavilion",
+          "caption": "Phase 1 · fire circle and outdoor kitchen",
+          "size": "half"
+        },
+        {
+          "src": "built-bioswale.jpg",
+          "alt": "Built bioswale with footbridge, new planting and shade sails",
+          "caption": "Completed · bioswale, footbridge and shade sails",
+          "size": "full"
+        },
+        {
+          "src": "built-seating.jpg",
+          "alt": "Campers using the completed limestone seating circle",
+          "caption": "Completed · limestone seating in use",
+          "size": "half"
+        },
+        {
+          "src": "built-path.jpg",
+          "alt": "Completed gravel path to the pavilion",
+          "caption": "Completed · path to the pavilion",
+          "size": "half"
+        },
+        {
+          "src": "planting-plan-l3-0.jpg",
+          "alt": "Camp Solelim planting plan sheet L3.0",
+          "caption": "L3.0 planting plan",
+          "size": "full",
+          "fit": "contain"
+        }
+      ]
+    }
+  ]
+}

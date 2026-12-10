@@ -1,0 +1,56 @@
+{
+  "slug": "sketchbook",
+  "title": "Sketchbook",
+  "subtitle": "Pen on paper",
+  "summary": "Every project starts with a pen. Observational and design sketches.",
+  "intro": "Every project starts with a pen. Observational and design sketches.",
+  "facts": [],
+  "hero": {
+    "src": "garden-plan.jpg",
+    "alt": "Hand-drawn garden plan",
+    "position": "30% 50%"
+  },
+  "sections": [
+    {
+      "heading": "",
+      "text": "",
+      "figures": [
+        {
+          "src": "garden-plan.jpg",
+          "alt": "Hand-drawn garden plan",
+          "caption": "Garden plan · hand drawn",
+          "size": "full",
+          "fit": "contain"
+        },
+        {
+          "src": "plaza-path.jpg",
+          "alt": "Pen sketch of a curving brick path through a plaza",
+          "caption": "Plaza path · pen",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "footbridge.jpg",
+          "alt": "Pen sketch of a footbridge",
+          "caption": "Footbridge · pen",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "hillside.jpg",
+          "alt": "Pen sketch of a hillside",
+          "caption": "Hillside · pen",
+          "size": "half",
+          "fit": "contain"
+        },
+        {
+          "src": "streetscape.jpg",
+          "alt": "Pen sketch of a street with planting notes",
+          "caption": "Streetscape · pen",
+          "size": "half",
+          "fit": "contain"
+        }
+      ]
+    }
+  ]
+}
